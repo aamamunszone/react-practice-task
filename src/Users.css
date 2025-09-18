@@ -1,0 +1,21 @@
+/* * {
+  border: 1px solid red;
+} */
+
+.totalUsers {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: blue;
+}
+
+.usersNumber {
+    font-family: monospace;
+    font-size: 24px;
+}
+
+.users {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
